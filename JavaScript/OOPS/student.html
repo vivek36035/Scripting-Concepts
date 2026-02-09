@@ -1,0 +1,30 @@
+<html lang="en">
+<head>
+    <title>Student Details</title>
+</head>
+<body>
+    <script>
+        class Student{
+            constructor(name,id,department){
+                this.name = name;
+                this.id = id;
+                this.department = department;
+            }
+
+            display(){
+                document.write("Student Name: "+name+"<br>");
+                document.write("Student ID: "+id+"<br>");
+                document.write("Student Department: "+department+"<br>");
+            }
+        }
+        let name = prompt("Enter Name: ");
+        let id = Number(prompt("Enter id: "))
+        let department = prompt("Enter department: ")
+
+        let obj = new Student(name,id,department);
+
+        obj.display();
+    </script>
+    
+</body>
+</html>

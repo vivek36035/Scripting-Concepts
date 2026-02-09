@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Area of Rectangle</title>
+</head>
+<body>
+    <script>
+
+        class Rectangle{
+            constructor(length,breadth){
+                this.length = length;
+                this.breadth = breadth;
+            }
+            Area(){
+                let area = length * breadth;
+                document.write("Area is: "+area+"<br>");
+            }
+
+        }
+
+        let length = parseFloat(prompt("Enter length of rectangle:"));
+        let breadth = parseFloat(prompt("Enter Breadth of rectangle:"));
+        document.write("Length is: "+length+"<br>");
+        document.write("Breadth is: "+breadth+"<br>");
+
+        let obj = new Rectangle(length,breadth);
+        obj.Area();
+
+
+    </script>
+</body>
+</html>

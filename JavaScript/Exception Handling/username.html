@@ -1,0 +1,20 @@
+<html>
+<body>
+<script>
+try {
+    let  username = (prompt("Enter userName: "));
+    
+
+    if (username.length==0)
+        throw new Error("UserName Must Not Be Empty");
+
+}
+catch (e) {
+    document.write("Error found: " + e.message + "<br>");
+}
+finally {
+    document.write("Finally block executed");
+}
+</script>
+</body>
+</html>

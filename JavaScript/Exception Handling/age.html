@@ -1,0 +1,21 @@
+<html>
+<body>
+<script>
+try {
+    let  age = Number(prompt("Enter Age "));
+    
+
+    if (age<18)
+        throw new Error("Age must be greater Than 18");
+
+    document.write("Age is "+age+"<br>");
+}
+catch (e) {
+    document.write("Error found: " + e.message + "<br>");
+}
+finally {
+    document.write("Finally block executed");
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<html>
+<head>
+    <title>BankAccount</title>
+</head>
+<body>
+<script>
+class BankAccount {
+  constructor(name, number, balance) {
+    this.accountName = name;
+    this.accountNumber = number;
+    this.balance = balance;
+  }
+
+  deposit(amount) {
+    this.balance += amount;
+    document.write("Deposited:", amount+"<br>");
+    document.write("Updated Balance:", this.balance+"<br>");
+  }
+
+  withdraw(amount) {
+    if (amount > this.balance) {
+      document.write("Insufficient balance"+"<br>");
+    } else {
+      this.balance -= amount;
+      document.write("Withdrawn:", amount+"<br>");
+      document.write("Updated Balance:", this.balance+"<br>");
+    }
+  }
+
+  display() {
+    document.write("Account Name:", this.accountName+"<br>");
+    document.write("Account Number:", this.accountNumber+"<br>");
+    document.write("Current Balance:", this.balance+"<br>");
+  }
+}
+
+let name = prompt("Enter Account Holder Name:");
+let number = prompt("Enter Account Number:");
+let balance = parseFloat(prompt("Enter Initial Balance:"));
+
+let account = new BankAccount(name, number, balance);
+
+account.display();
+
+
+let depositAmount = parseFloat(prompt("Enter Deposit Amount:"));
+account.deposit(depositAmount);
+
+let withdrawAmount = parseFloat(prompt("Enter Withdraw Amount:"));
+account.withdraw(withdrawAmount);
+document.write("<br>");
+document.write("----- Final Account Details -----");
+account.display();
+
+</script>
+</body>
+</html>
