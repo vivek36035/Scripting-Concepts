@@ -1,0 +1,12 @@
+var myage = 21;
+var price = 199.99;
+var name1 = "Vivek";
+var isStudent = true;
+var marks = [85, 90, 78];
+var person = ["Rahul", 22];
+console.log("Age:", myage);
+console.log("Price:", price);
+console.log("Name:", name1);
+console.log("Is Student:", isStudent);
+console.log("Marks:", marks);
+console.log("Tuple Person:", person);

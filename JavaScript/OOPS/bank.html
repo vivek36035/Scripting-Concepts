@@ -45,9 +45,11 @@ account.display();
 
 let depositAmount = parseFloat(prompt("Enter Deposit Amount:"));
 account.deposit(depositAmount);
+account.display();
 
 let withdrawAmount = parseFloat(prompt("Enter Withdraw Amount:"));
 account.withdraw(withdrawAmount);
+account.display();
 document.write("<br>");
 document.write("----- Final Account Details -----");
 account.display();
